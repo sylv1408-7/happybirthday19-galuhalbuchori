@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#090b0e"
+    >
+
+    <title>Untuk Kamu — 19</title>
+
+
+    <!-- =====================================================
+         GOOGLE FONT
+         ===================================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =====================================================
+         CSS
+         ===================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     GLOBAL PARTICLE CANVAS
+     ========================================================= -->
+
+<canvas id="particleCanvas"></canvas>
+
+<!-- Decorative UI: subtle, non-photo elements -->
+<div class="page-progress" aria-hidden="true"><span id="pageProgress"></span></div>
+<div class="ambient-corner ambient-corner-tl" aria-hidden="true"></div>
+<div class="ambient-corner ambient-corner-br" aria-hidden="true"></div>
+
+
+<!-- =========================================================
+     MUSIC
+     ========================================================= -->
+
+<audio
+    id="birthdayMusic"
+    loop
+    preload="auto"
+>
+    <!--
+    Kalau nanti kamu punya file instrumental:
+    assets/music/pilu-membiru.mp3
+
+    letakkan file tersebut di folder:
+    assets/music/
+
+    lalu aktifkan src di bawah.
+    -->
+
+    <source
+        src="assets/music/pilu-membiru.mp3"
+        type="audio/mpeg"
+    >
+</audio>
+
+
+<!-- =========================================================
+     MAIN
+     ========================================================= -->
+
+<main id="app">
+
+
+    <!-- =====================================================
+         LOADING SCREEN
+         ===================================================== -->
+
+    <section
+        id="loadingScreen"
+        class="screen loading-screen active"
+    >
+
+        <div class="loading-stars"></div>
+
+        <div class="loading-orbit orbit-loading-one"></div>
+        <div class="loading-orbit orbit-loading-two"></div>
+
+        <div class="loading-center">
+
+            <div
+                class="loading-number"
+                id="loadingNumber"
+            >
+                19
+            </div>
+
+            <div class="loading-line">
+
+                <span
+                    id="loadingLineProgress"
+                ></span>
+
+            </div>
+
+            <div
+                class="loading-percent"
+                id="loadingPercent"
+            >
+                0%
+            </div>
+
+            <p class="loading-text">
+                sedang menyiapkan sesuatu untuk kamu...
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         OPENING SCREEN
+         ===================================================== -->
+
+    <section
+        id="openingScreen"
+        class="screen opening-screen"
+    >
+
+        <div class="opening-particles"></div>
+        <div class="lux-layer" aria-hidden="true"></div>
+        <span class="floating-label left">03 · 09 · 2026</span><span class="floating-label right">CHAPTER ONE</span>
+
+        <div class="opening-glow opening-glow-one"></div>
+        <div class="opening-glow opening-glow-two"></div>
+
+
+        <div class="opening-decoration decoration-left">
+            03
+        </div>
+
+        <div class="opening-decoration decoration-right">
+            19
+        </div>
+
+
+        <div class="opening-content">
+
+            <div class="opening-top">
+
+                <span>
+                    03 · 09 · 2026
+                </span>
+
+                <i></i>
+
+                <span>
+                    CHAPTER 01
+                </span>
+
+            </div>
+
+
+            <p class="opening-small">
+
+                untuk seseorang
+                yang hari ini bertambah satu tahun
+
+            </p>
+
+
+            <h1 class="opening-title">
+
+                <span>
+                    ini bukan cuma
+                </span>
+
+                <strong>
+                    ucapan ulang tahun.
+                </strong>
+
+            </h1>
+
+
+            <p class="opening-description">
+
+                ini sedikit cerita tentang kamu,
+                tentang perjalanan kamu,
+                tentang bagaimana seorang bayi kecil
+                akhirnya tumbuh menjadi seseorang
+                yang sekarang sylvi kenal.
+
+            </p>
+
+
+            <button
+                id="enterButton"
+                class="enter-button"
+                type="button"
+            >
+
+                <span>
+                    BUKA CERITANYA
+                </span>
+
+                <b>
+                    →
+                </b>
+
+            </button>
+
+        </div>
+
+
+        <div class="opening-bottom">
+
+            <span>
+                MADE WITH LOVE
+            </span>
+
+            <span>
+                SCROLL TO BEGIN
+            </span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         19 YEARS INTRO
+         ===================================================== -->
+
+    <section
+        id="yearsIntro"
+        class="years-intro-section"
+    >
+
+        <div class="sprinkle-field" aria-hidden="true"></div>
+        <div class="years-bg-grid"></div>
+        <div class="lux-layer" aria-hidden="true"></div>
+        <span class="floating-label left">THE YEARS BEFORE US</span><span class="floating-label right">A LIFE IN FRAMES</span>
+<div class="years-orbit years-orbit-one" aria-hidden="true"></div>
+<div class="years-orbit years-orbit-two" aria-hidden="true"></div>
+<div class="years-cross years-cross-left" aria-hidden="true"></div>
+<div class="years-cross years-cross-right" aria-hidden="true"></div>
+
+        <div class="years-big-glow"></div>
+
+        <div
+            class="years-particles"
+            id="yearsParticles"
+        ></div>
+
+
+        <div class="years-intro-content">
+
+            <div class="chapter-label">
+                CHAPTER 01
+            </div>
+
+
+            <div class="nineteen">
+
+                <span class="nineteen-one">
+                    1
+                </span>
+
+                <span class="nineteen-nine">
+                    9
+                </span>
+
+            </div>
+
+
+            <h2>
+                nineteen years.
+            </h2>
+
+
+            <p>
+
+                sebelum menjadi seseorang
+                yang sylvi kenal sekarang,
+                ada begitu banyak versi kecil
+                dari diri kamu yang pernah hidup
+                dan tumbuh.
+
+            </p>
+
+
+            <div class="scroll-more">
+
+                <span></span>
+
+                scroll untuk mengingat perjalanan ini sayaaang 
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         LIFE TIMELINE
+         ===================================================== -->
+
+    <section
+        id="lifeTimeline"
+        class="life-timeline"
+    >
+
+        <div class="sprinkle-field" aria-hidden="true"></div>
+        <div class="lux-layer" aria-hidden="true"></div>
+        <span class="floating-label left">MEMORIES · 01—05</span><span class="floating-label right">GROWING UP</span>
+
+
+        <!-- PROGRESS LINE -->
+
+        <div class="timeline-line">
+
+            <div
+                id="timelineFill"
+                class="timeline-fill"
+            ></div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             2007 — BABY
+             ================================================= -->
+
+        <article
+            class="life-card active"
+            data-index="0"
+        >
+
+            <div class="life-background-number">
+                01
+            </div>
+
+
+            <div class="life-text">
+
+                <span class="life-year">
+                    2007
+                </span>
+
+
+                <h2>
+
+                    semuanya
+                    <em>dimulai dari sini.</em>
+
+                </h2>
+
+
+                <p class="life-main">
+
+                    Seorang bayi kecil lahir,
+                    belum tau dunia akan membawanya
+                    ke mana.
+
+                </p>
+
+
+                <p class="life-small">
+
+                    Dan tentu saja...
+                    belum tau kalau suatu hari
+                    bakal punya pacar yang
+                    cantik seperti sylvi.
+
+                </p>
+
+
+                <div class="life-tags">
+
+                    <span>
+                        BABY VERSION
+                    </span>
+
+                    <span>
+                        LEVEL 01
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="life-photo-area">
+
+                <div class="memory-card card-top">
+
+                    <small>
+                        MEMORY
+                    </small>
+
+                    <strong>
+                        01
+                    </strong>
+
+                </div>
+
+
+                <div class="memory-card card-bottom">
+
+                    <small>
+                        YEAR
+                    </small>
+
+                    <strong>
+                        2007
+                    </strong>
+
+                </div>
+
+
+                <div class="photo-ring"></div>
+
+
+                <div class="memory-photo tilt-left">
+
+                    <div class="photo-label">
+                        THE BEGINNING
+                    </div>
+
+                    <img
+                        src="assets/photos/baby.png"
+                        alt="Foto masa kecil"
+                    >
+
+                    <div class="photo-caption">
+
+                        <span>
+                            BABY VERSION
+                        </span>
+
+                        <span>
+                            2007
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <span class="spark spark-1"></span>
+                <span class="spark spark-2"></span>
+                <span class="spark spark-3"></span>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =================================================
+             2013 — SD
+             ================================================= -->
+
+        <article
+            class="life-card"
+            data-index="1"
+        >
+
+            <div class="life-background-number">
+                02
+            </div>
+
+
+            <div class="life-text">
+
+                <span class="life-year">
+                    2013
+                </span>
+
+
+                <h2>
+
+                    mulai punya
+                    <em>dunia sendiri.</em>
+
+                </h2>
+
+
+                <p class="life-main">
+
+                    Sekolah, teman,
+                    bermain dan ketawa
+                    tanpa terlalu banyak
+                    memikirkan hidup.
+
+                </p>
+
+
+                <p class="life-small">
+
+                    Mungkin belum tau
+                    apa itu tanggung jawab,
+                    tapi sudah tahu cara
+                    bikin orang lain kesal.
+
+                </p>
+
+
+                <div class="life-tags">
+
+                    <span>
+                        SCHOOL DAYS
+                    </span>
+
+                    <span>
+                        LEVEL 07
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="life-photo-area">
+
+                <div class="memory-card card-top">
+
+                    <small>
+                        MEMORY
+                    </small>
+
+                    <strong>
+                        02
+                    </strong>
+
+                </div>
+
+
+                <div class="memory-card card-bottom">
+
+                    <small>
+                        YEAR
+                    </small>
+
+                    <strong>
+                        2013
+                    </strong>
+
+                </div>
+
+
+                <div class="photo-ring"></div>
+
+
+                <div class="memory-photo tilt-right">
+
+                    <div class="photo-label">
+                        SCHOOL DAYS
+                    </div>
+
+                    <img
+                        src="assets/photos/sd.png"
+                        alt="Foto SD"
+                    >
+
+                    <div class="photo-caption">
+
+                        <span>
+                            LITTLE YOU
+                        </span>
+
+                        <span>
+                            2013
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <span class="spark spark-1"></span>
+                <span class="spark spark-2"></span>
+                <span class="spark spark-3"></span>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =================================================
+             2019 — SMP
+             ================================================= -->
+
+        <article
+            class="life-card"
+            data-index="2"
+        >
+
+            <div class="life-background-number">
+                03
+            </div>
+
+
+            <div class="life-text">
+
+                <span class="life-year">
+                    2019
+                </span>
+
+
+                <h2>
+
+                    mulai mencari
+                    <em>siapa dirimu.</em>
+
+                </h2>
+
+
+                <p class="life-main">
+
+                    Dunia mulai terasa
+                    lebih besar.
+                    Teman berubah,
+                    mimpi berubah,
+                    kamu juga mulai berubah
+                    langkah mulai terasa.
+
+                </p>
+
+
+                <p class="life-small">
+
+                    Fase ketika gaya mulai berubah,
+                    pemikiran mulai berkembang,
+                    dan tingkat ketengilan
+                    ikut naik.
+
+                </p>
+
+
+                <div class="life-tags">
+
+                    <span>
+                        TEENAGE ERA
+                    </span>
+
+                    <span>
+                        LEVEL 13
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="life-photo-area">
+
+                <div class="memory-card card-top">
+
+                    <small>
+                        MEMORY
+                    </small>
+
+                    <strong>
+                        03
+                    </strong>
+
+                </div>
+
+
+                <div class="memory-card card-bottom">
+
+                    <small>
+                        YEAR
+                    </small>
+
+                    <strong>
+                        2019
+                    </strong>
+
+                </div>
+
+
+                <div class="photo-ring"></div>
+
+
+                <div class="memory-photo tilt-left">
+
+                    <div class="photo-label">
+                        TEENAGE ERA
+                    </div>
+
+                    <img
+                        src="assets/photos/smp.png"
+                        alt="Foto SMP"
+                    >
+
+                    <div class="photo-caption">
+
+                        <span>
+                            GROWING UP
+                        </span>
+
+                        <span>
+                            2019
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <span class="spark spark-1"></span>
+                <span class="spark spark-2"></span>
+                <span class="spark spark-3"></span>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =================================================
+             2024 — SMK
+             ================================================= -->
+
+        <article
+            class="life-card"
+            data-index="3"
+        >
+
+            <div class="life-background-number">
+                04
+            </div>
+
+
+            <div class="life-text">
+
+                <span class="life-year">
+                    2024
+                </span>
+
+
+                <h2>
+
+                    semakin besar,
+                    <em>semakin banyak cerita.</em>
+
+                </h2>
+
+
+                <p class="life-main">
+
+                    Mulai ada mimpi
+                    yang harus dikejar,
+                    keputusan yang harus dibuat,
+                    dan banyak hal yang
+                    harus diperjuangkan.
+
+                </p>
+
+
+                <p class="life-small">
+
+                    Hidup mulai tidak sesederhana
+                    waktu masih kecil.
+                    Tapi kamu tetap berjalan langkah demi langkah
+                    yang terkadang mungkin meringkuk seorang diri dalam kesepian di temani tangis serta ke khawatiran setiap langkah kamu.
+
+                </p>
+
+
+                <div class="life-tags">
+
+                    <span>
+                        THE JOURNEY
+                    </span>
+
+                    <span>
+                        LEVEL 17
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="life-photo-area">
+
+                <div class="memory-card card-top">
+
+                    <small>
+                        MEMORY
+                    </small>
+
+                    <strong>
+                        04
+                    </strong>
+
+                </div>
+
+
+                <div class="memory-card card-bottom">
+
+                    <small>
+                        YEAR
+                    </small>
+
+                    <strong>
+                        2024
+                    </strong>
+
+                </div>
+
+
+                <div class="photo-ring"></div>
+
+
+                <div class="memory-photo tilt-right">
+
+                    <div class="photo-label">
+                        THE JOURNEY
+                    </div>
+
+                    <img
+                        src="assets/photos/smk.png"
+                        alt="Foto SMK"
+                    >
+
+                    <div class="photo-caption">
+
+                        <span>
+                            KEEP GOING
+                        </span>
+
+                        <span>
+                            2024
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <span class="spark spark-1"></span>
+                <span class="spark spark-2"></span>
+                <span class="spark spark-3"></span>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =================================================
+             2026 — SEKARANG
+             ================================================= -->
+
+        <article
+            class="life-card final-life"
+            data-index="4"
+        >
+
+            <div class="life-background-number">
+                05
+            </div>
+
+
+            <div class="life-text">
+
+                <span class="life-year">
+                    2026
+                </span>
+
+
+                <h2>
+
+                    dan sekarang...
+                    <em>kamu sudah 19.</em>
+
+                </h2>
+
+
+                <p class="life-main">
+
+                    Dari bayi kecil di foto pertama
+                    sampai seseorang yang sekarang
+                    sedang membaca halaman ini.
+
+                </p>
+
+
+                <p class="life-small">
+
+                    19 tahun.
+                    Bukan perjalanan yang sebentar 
+                    bukan juga yang sederhana.
+                    Dan sylvi senang bisa melihat
+                    salah satu bagian dari perjalanan itu.
+
+                </p>
+
+
+                <div class="life-tags">
+
+                    <span>
+                        LEVEL 19
+                    </span>
+
+                    <span>
+                        NEW CHAPTER
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="life-photo-area final-photo-area">
+
+                <div class="final-number">
+                    19
+                </div>
+
+
+                <div class="memory-card card-top">
+
+                    <small>
+                        STATUS
+                    </small>
+
+                    <strong>
+                        19
+                    </strong>
+
+                </div>
+
+
+                <div class="memory-card card-bottom">
+
+                    <small>
+                        CHAPTER
+                    </small>
+
+                    <strong>
+                        2026
+                    </strong>
+
+                </div>
+
+
+                <div class="photo-ring final-ring"></div>
+
+
+                <div class="memory-photo tilt-left">
+
+                    <div class="photo-label">
+                        CURRENT VERSION
+                    </div>
+
+                    <img
+                        src="assets/photos/galuh1.jpeg"
+                        alt="Foto Galuh sekarang"
+                    >
+
+                    <div class="photo-caption">
+
+                        <span>
+                            LEVEL 19
+                        </span>
+
+                        <span>
+                            2026
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <span class="spark spark-1"></span>
+                <span class="spark spark-2"></span>
+                <span class="spark spark-3"></span>
+
+            </div>
+
+
+            <button
+                id="continueButton"
+                class="continue-button"
+                type="button"
+            >
+
+                <span>
+                    tapi perjalanan ini belum selesai
+                </span>
+
+                <b>
+                    ↓
+                </b>
+
+            </button>
+
+        </article>
+
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CHAPTER 02 — KALIAN
+         ===================================================== -->
+
+    <section
+        id="coupleScene"
+        class="couple-scene"
+    >
+
+        <div class="couple-background"></div>
+        <div class="lux-layer" aria-hidden="true"></div>
+        <span class="floating-label left">CHAPTER TWO</span><span class="floating-label right">OUR LITTLE WORLD</span>
+<div class="scene-scanline" aria-hidden="true"></div>
+<div class="couple-orbit" aria-hidden="true"></div>
+<div class="couple-cross couple-cross-left" aria-hidden="true"></div>
+<div class="couple-cross couple-cross-right" aria-hidden="true"></div>
+
+        <div
+            class="couple-particles"
+            id="coupleParticles"
+        ></div>
+
+
+        <div class="couple-header">
+
+            <span>
+                CHAPTER 02
+            </span>
+
+            <h2>
+                lalu ada <em>kita.</em>
+            </h2>
+
+            <p>
+                dari semua perjalanan kamu,
+                ada satu bagian yang akhirnya
+                mempertemukan kita.
+            </p>
+
+        </div>
+
+
+        <div class="couple-gallery">
+
+
+            <button
+                class="couple-photo photo-one"
+                type="button"
+                data-caption="salah satu kenangan yang sylvi simpan baik-baik."
+            >
+
+                <img
+                    src="assets/photos/sg1.jpeg"
+                    alt="Kenangan kami"
+                >
+
+            </button>
+
+
+            <button
+                class="couple-photo photo-two"
+                type="button"
+                data-caption="ternyata punya kamu seseru ini."
+            >
+
+                <img
+                    src="assets/photos/sg2.jpeg"
+                    alt="Kenangan kami"
+                >
+
+            </button>
+
+
+            <button
+                class="couple-photo photo-three"
+                type="button"
+                data-caption="meskipun kadang kamu ngeselin."
+            >
+
+                <img
+                    src="assets/photos/sg3.jpeg"
+                    alt="Kenangan kami"
+                >
+
+            </button>
+
+
+            <button
+                class="couple-photo photo-four"
+                type="button"
+                data-caption="tapi tetap jadi salah satu orang favorit sylvi."
+            >
+
+                <img
+                    src="assets/photos/sg4.jpeg"
+                    alt="Kenangan kami"
+                >
+
+            </button>
+
+
+        </div>
+
+
+        <div
+            id="coupleCaption"
+            class="couple-caption"
+        >
+            klik salah satu foto.
+        </div>
+
+
+        <button
+            id="letterButton"
+            class="letter-button"
+            type="button"
+        >
+
+            <span>
+                ada sesuatu yang mau sylvi bilang
+            </span>
+
+            <b>
+                →
+            </b>
+
+        </button>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SURAT
+         ===================================================== -->
+
+    <section
+        id="letterScene"
+        class="letter-scene"
+    >
+
+        <div class="sprinkle-field" aria-hidden="true"></div>
+        <div class="letter-glow"></div>
+        <div class="lux-layer" aria-hidden="true"></div>
+        <span class="floating-label left">A LETTER I MEAN</span><span class="floating-label right">FOR YOU</span>
+<div class="letter-orbit" aria-hidden="true"></div>
+<div class="letter-rule letter-rule-left" aria-hidden="true"></div>
+<div class="letter-rule letter-rule-right" aria-hidden="true"></div>
+
+        <div class="letter-content">
+
+            <span class="letter-label">
+                FOR YOU
+            </span>
+
+
+            <h2>
+                untuk kamu,
+                yang sekarang sudah 19.
+            </h2>
+
+
+            <div
+                id="letterText"
+                class="letter-text"
+            >
+
+                <p>
+                    sylvi mungkin nggak selalu tau
+                    bagaimana caranya menjelaskan
+                    apa yang sylvi rasakan.
+
+                    Tapi hari ini sylvi cuma ingin
+                    bilang satu hal
+                    sylvi bangga melihat kamu
+                    sampai sejauh ini,
+                    sylvi bangga di setiap langkah kamu., 
+                    sylvi bangga punya kamu sayaaang, dan  
+                    sylvi bangga punya seseorang hebat seperti kamu sayaaang 
+                </p>
+
+                <p>
+                    doa serta harapan sylvi di umur 19 ini,
+                    kamu tetap punya keberanian
+                    untuk mengejar apa yang kamu mau.
+
+                    hingga hal-hal baik
+                    datang lebih banyak.
+                    serta langkah kamu selalu
+                    menemukan jalannya.
+                </p>
+
+                <p>
+                    Dan kalau suatu hari nanti
+                    kamu melihat kembali halaman ini,
+                    sylvi harap kamu tersenyum
+                    dan ingat bahwa pernah ada
+                    seseorang yang benar-benar
+                    senang melihat kamu tumbuh.
+                </p>
+
+            </div>
+
+
+            <div class="letter-signature">
+
+                <span>
+                    dari sylvi,
+                </span>
+
+                <strong>
+                    yang sayang kamu.
+                </strong>
+
+            </div>
+
+
+            <button
+                id="birthdayFinalButton"
+                class="birthday-final-button"
+                type="button"
+            >
+
+                lihat ucapan terakhir
+
+                <b>
+                    ↓
+                </b>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FINAL
+         ===================================================== -->
+
+    <section
+        id="finalScene"
+        class="final-scene"
+    >
+
+        <div class="lux-layer" aria-hidden="true"></div>
+        <span class="floating-label left">03 · 09 · 2026</span><span class="floating-label right">HAPPY BIRTHDAY</span>
+
+        <div
+            class="final-particles"
+            id="finalParticles"
+        ></div>
+
+
+        <div class="final-content">
+
+            <span>
+                03 · 09 · 2026
+            </span>
+
+
+            <div class="final-age">
+                19
+            </div>
+
+
+            <h2>
+                happy birthday,
+                <em>Aluh.</em>
+            </h2>
+
+
+            <p>
+                selamat bertambah usia.
+                Sylvi berharap tahun ini menjadi
+                salah satu tahun terbaik kamu.
+            </p>
+
+
+            <div class="final-line"></div>
+
+
+            <small>
+                dibuat khusus untuk kamu,
+                dengan banyak cinta.
+            </small>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+     ========================================================= -->
+
+<script
+    src="script.js"
+></script>
+
+</body>
+</html>
